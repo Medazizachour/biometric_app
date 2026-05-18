@@ -1,6 +1,6 @@
-# 🧬 PanaBio Authentication
+# 🧬 Bio Authentication
 
-**PanaBio Authentication** is a web-based biometric authentication system designed for industrial production environments. It provides secure, role-based access control using fingerprint identification and communicates user authority to external systems (MES) via TCP socket messages.
+**Bio Authentication** is a web-based biometric authentication system designed for industrial production environments. It provides secure, role-based access control using fingerprint identification and communicates user authority to external systems (MES) via TCP socket messages.
 
 ---
 

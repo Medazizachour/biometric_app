@@ -216,5 +216,5 @@ python Script/ListFunctions.py
 ## 📜 License
 
 This project is proprietary and for internal use only.  
-© Panasonic Manufacturing — Industrial IT / Automation Team.
+© Manufacturing — Industrial IT / Automation Team.
 

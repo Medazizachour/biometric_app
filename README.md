@@ -124,7 +124,7 @@ bioauthentification/
 ### 1 — Clone
 
 ```bash
-git clone 
+git clone https://github.com/Medazizachour/biometric_app.git
 cd bio_authentification
 ```
 
